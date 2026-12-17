@@ -29,7 +29,7 @@ if (process.env.WOTW_RANDOMIZER_APPIMAGE_ROOT) {
 
 // Override session data path to have a clean app data directory.
 // Otherwise, Chromium will pollute it...
-app.setPath("sessionData", path.join(app.getPath("userData"), "launcher"))
+app.setPath("sessionData", getUserDataPath("launcher"))
 
 log.transports.file.resolvePathFn = () => getUserDataPath("logs/launcher.log")
 
